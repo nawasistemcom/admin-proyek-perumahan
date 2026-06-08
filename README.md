@@ -62,6 +62,35 @@ https://nawasistem.com/blog/
 - Estate Management
 - Quality Control Rumah
 
+  ## Artikel Terkait
+
+- Admin Proyek Perumahan: Tugas, Tanggung Jawab, dan Skill yang Harus Dimiliki
+  https://nawasistem.com/admin-proyek-perumahan-tugas-tanggung-jawab-dan-skill-yang-harus-dimiliki/
+
+- Format Laporan Harian Admin Proyek
+  (tambahkan setelah artikel publish)
+
+- Administrasi Proyek yang Rapi dan Profesional
+  (tambahkan setelah artikel publish)
+
+- Dashboard Proyek Perumahan: Cara Modern Monitoring Progress & Kontrol Proyek
+  https://nawasistem.com/dashboard-proyek-perumahan-cara-modern-monitoring-progress-kontrol-proyek/
+
+## Produk Terkait
+
+- Admin Proyek Juara
+  https://nawasistem.com/admin-proyek-juara/
+
+- Template Profesional Proyek Konstruksi
+  https://nawasistem.com/template-profesional-proyek-konstruksi/
+
+- Dashboard Proyek Perumahan
+  https://nawasistem.com/dashboard-proyek-perumahan/
+
+## Website Resmi
+
+https://nawasistem.com
+
 ## License
 
 For educational and professional project management purposes.
